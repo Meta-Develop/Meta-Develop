@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Metachandesuyo&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 5388, Total PRs: 770, Total Issues: 464, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 5413, Total PRs: 770, Total Issues: 464, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 100.27995486327383;
+        stroke-dashoffset: 100.27995395094575;
       }
     }
   
